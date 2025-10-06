@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"contactdiary","l":"AddContact"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"contactdiary","l":"MainWin"},{"p":"contactdiary","l":"ManageContact"},{"p":"contactdiary","l":"MyThread"},{"p":"contactdiary","l":"Person"}];updateSearchResults();
